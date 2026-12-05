@@ -1,4 +1,9 @@
-import instagramImage from "../assets/Instagram.png";
+import InstagramImage from "../assets/Instagram.png";
+import EliteHairStudioImage from "../assets/EliteHairStudio.png";
+import WeatherImage from "../assets/Weather.png";
+import SocialMediaImage from "../assets/SocialMedia.png";
+import TNBookingBusImage from "../assets/TNBookingBus.jpg";
+
 export const projects = [
   {
     id: 1,
@@ -7,7 +12,7 @@ export const projects = [
     techStack: ["React", "JavaScript", "HTML5", "CSS3"],
     githubLink: "https://github.com/Santhosh68926/Instagram",
     liveLink: "https://insta-santhosh.netlify.app/",
-    image: instagramImage
+    image: InstagramImage
   },
   {
     id: 2,
@@ -16,7 +21,7 @@ export const projects = [
     techStack: ["PHP", "JavaScript", "SCSS", "HTML5"],
     githubLink: "https://github.com/Santhosh68926/Elite-Hair-Studio",
     liveLink: "https://elitehairstudio.rf.gd/",
-    image: "../src/assets/EliteHairStudio.png"
+    image: EliteHairStudioImage
   },
   {
     id: 3,
@@ -34,7 +39,7 @@ export const projects = [
     techStack: ["Base44 AI", "AI-Assisted Development"],
     githubLink: "https://github.com/Santhosh68926/TamilNadu-TravelHub",
     liveLink: "https://tamilnadu-travelhub.base44.app/",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT80K83Fnqb6Hz0WwVJNwHOa7dYy3-5Bfm4qA&s"
+    image: TNBookingBusImage
   },
   {
     id: 5,
@@ -43,7 +48,7 @@ export const projects = [
     techStack: ["AI-Assisted Development"],
     githubLink: "https://github.com/Santhosh68926/Weather-Dashboard",
     liveLink: "https://weather-dashboard-demo.vercel.app/",
-    image: "../src/assets/Weather.png"
+    image: WeatherImage
   },
   {
     id: 6,
@@ -52,6 +57,6 @@ export const projects = [
     techStack: ["React", "D3.js", "Express.js", "PostgreSQL", "JWT Auth"],
     githubLink: "",
     liveLink: "https://social-analytics-demo.vercel.app/",
-    image: "../src/assets/SocialMedia.png"
+    image: SocialMediaImage
   },
 ];
