@@ -1,3 +1,4 @@
+import instagramImage from "../assets/Instagram.png";
 export const projects = [
   {
     id: 1,
@@ -6,7 +7,7 @@ export const projects = [
     techStack: ["React", "JavaScript", "HTML5", "CSS3"],
     githubLink: "https://github.com/Santhosh68926/Instagram",
     liveLink: "https://insta-santhosh.netlify.app/",
-    image: "../src/assets/Instagram.png"
+    image: instagramImage
   },
   {
     id: 2,
