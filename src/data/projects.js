@@ -3,6 +3,7 @@ import EliteHairStudioImage from "../assets/EliteHairStudio.png";
 import WeatherImage from "../assets/Weather.png";
 import SocialMediaImage from "../assets/SocialMedia.png";
 import TNBookingBusImage from "../assets/TNBookingBus.jpg";
+import CRMImage from "../assets/CRM.png";
 
 export const projects = [
   {
@@ -30,7 +31,7 @@ export const projects = [
     techStack: ["Base44 AI", "AI-Assisted Development"],
     githubLink: "https://github.com/Santhosh68926/SalesFlow-CRM",
     liveLink: "https://sales-flow-crm-98da58c6.base44.app/",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTprPhSOlkoCbJD1Ig-RVyDFt3vdkcBgnFB8Q&s"
+    image: CRMImage
   },
   {
     id: 4,
