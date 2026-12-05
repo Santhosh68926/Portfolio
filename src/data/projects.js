@@ -6,7 +6,7 @@ export const projects = [
     techStack: ["React", "JavaScript", "HTML5", "CSS3"],
     githubLink: "https://github.com/Santhosh68926/Instagram",
     liveLink: "https://insta-santhosh.netlify.app/",
-    image: "/assets/projects/instagram.jpg"
+    image: "../src/assets/Instagram.png"
   },
   {
     id: 2,
@@ -15,7 +15,7 @@ export const projects = [
     techStack: ["PHP", "JavaScript", "SCSS", "HTML5"],
     githubLink: "https://github.com/Santhosh68926/Elite-Hair-Studio",
     liveLink: "https://elitehairstudio.rf.gd/",
-    image: "/assets/projects/elite-hair-studio.jpg"
+    image: "../src/assets/EliteHairStudio.png"
   },
   {
     id: 3,
@@ -42,7 +42,7 @@ export const projects = [
     techStack: ["AI-Assisted Development"],
     githubLink: "https://github.com/Santhosh68926/Weather-Dashboard",
     liveLink: "https://weather-dashboard-demo.vercel.app/",
-    image: "/assets/projects/weather.jpg"
+    image: "../src/assets/Weather.png"
   },
   {
     id: 6,
@@ -51,15 +51,6 @@ export const projects = [
     techStack: ["React", "D3.js", "Express.js", "PostgreSQL", "JWT Auth"],
     githubLink: "",
     liveLink: "https://social-analytics-demo.vercel.app/",
-    image: "/assets/projects/analytics.jpg"
+    image: "../src/assets/SocialMedia.png"
   },
-  {
-    id: 7,
-    name: "E-Commerce Platform",
-    description: "An e-commerce platform featuring user authentication, product management, shopping cart, and payment integration.",
-    techStack: ["React", "Node.js", "MongoDB", "Stripe API", "Tailwind CSS"],
-    githubLink: "",
-    liveLink: "https://ecommerce-demo.vercel.app/login",
-    image: "/assets/projects/ecommerce.jpg"
-  }
 ];
